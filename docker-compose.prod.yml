@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  postgres:
+    volumes:
+      - postgres_prod_data:/var/lib/postgresql/data
+volumes:
+  postgres_prod_data:

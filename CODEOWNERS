@@ -1,0 +1,6 @@
+ Default owners for everything
+* @cyberai
+
+ Service owners
+/services/quarantine/ @cyberai
+/services/workers/ @cyberai

@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: hyb-cop
+  labels:
+    name: hyb-cop
+    istio-injection: enabled
